@@ -1,0 +1,20 @@
+# Ignore datasets
+fire_dataset_faster_rcnn/
+fire_dataset_yolo11m/
+
+# Ignore models
+models/
+
+# Ignore outputs
+outputs/
+runs/
+temp_outputs/
+temp_videos/
+uploads/
+
+# Ignore large files
+*.pt
+*.pth
+*.jpg
+*.png
+*.mp4
